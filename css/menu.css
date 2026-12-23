@@ -14,9 +14,9 @@
 
 .header-inner {
   width: 100%;
-  max-width: var(--container-max);
+  max-width: min(95vw, 152rem);
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 0 clamp(1.4rem, 2vw, 2.8rem);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -148,21 +148,24 @@
   transform: translateY(-8px) rotate(-45deg);
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 1360px) {
   .brand-sub {
     display: none;
   }
+  .brand-name {
+    font-size: 1.4rem;
+  }
   .menu-items li a {
-    padding: 0.7rem 0.75rem;
-    font-size: 1.22rem;
+    padding: 0.65rem 0.72rem;
+    font-size: 1.2rem;
   }
   .nav-cta {
-    padding: 0.8rem 1.2rem;
-    font-size: 1.2rem;
+    padding: 0.75rem 1.15rem;
+    font-size: 1.18rem;
   }
 }
 
-@media (max-width: 1040px) {
+@media (max-width: 1120px) {
   .menu-toggle {
     display: inline-flex;
   }
