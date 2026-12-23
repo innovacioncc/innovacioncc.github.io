@@ -813,6 +813,11 @@
   height: 25rem;
 }
 
+.mokyr-photo--contain img {
+  object-fit: contain;
+  background: #F1F5F9;
+}
+
 .mokyr-photo figcaption {
   padding: 0.9rem 1.2rem;
   font-size: 1.24rem;
